@@ -142,13 +142,12 @@ Game Dev          → Unity-based projects
 
 ## 🌐 CONNECT
 
-<p align="center">
-  <a href="https://github.com/utkuhanakar">GitHub</a> •
-  <a href="https://www.linkedin.com/in/utkuhanakar/">LinkedIn</a> •
-  <a href="mailto:email-removed">Email</a>
+<p align="left">
+<a href="https://www.linkedin.com/in/utkuhanakar/" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://instagram.com/utkuhanakar?igsh=MTZ6eWpoeGhyM3pzdQ==" target="blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="mailto:email-removed"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
----
 
 ## ⚙️ CORE LOOP
 
