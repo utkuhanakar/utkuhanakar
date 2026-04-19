@@ -10,7 +10,6 @@
   <img src="https://komarev.com/ghpvc/?username=utkuhanakar&color=blueviolet&style=flat-square"/>
 </p>
 
----
 
 ## >>>TERMINAL
 
@@ -27,6 +26,13 @@ AI / Game Development / Systems
 > status
 learning... building... improving...
 ```
+## 🏗️ SYSTEM ARCHITECT & DEVELOPER
+> "I build the architecture first, then use AI to weave the code at light speed."
+
+- 🔭 **Current Focus:** Developing **Virentah** (Steam Project) & University Coursework.
+- ⚡ **Vibe Coding Philosophy:** Leveraging AI (Cursor/Claude/Antigravity) for rapid implementation while maintaining strict system design.
+- 🎓 **Education:** Samsun University - Software Engineering (1st Year).
+
 
 ---
 
@@ -34,27 +40,63 @@ learning... building... improving...
 
 ```text id="skx1"
 Languages:
-C / Python / HTML / CSS
+C / Python / HTML / CSS 
 
 Currently Expanding:
-JavaScript
+CSS / JavaScript 
 
 Game Development:
-Unity (core mechanics & logic)
+Unity (core mechanics & logic) / C#
 
 Tools:
-Git / GitHub / VS Code / PyCharm
+Git / GitHub / VS Code / PyCharm / Visual Studio / Visual Studio Code / Antigravity / Cursor
 Anaconda / Spyder
 
 Design:
 Figma (UI basics)
 Blender (beginner)
+Canva
+Capcut
 
 Focus:
 Artificial Intelligence
 Game Systems
 Software Engineering
 ```
+
+## 🚀 ACTIVE PROJECTS & ROADMAP
+
+| Project | Status | Tech Stack | Description |
+| :--- | :--- | :--- | :--- |
+| **Virentah** | 🛠 In Dev | Unity / AI-Generated C# | **AI-Driven Game Dev:** Managing Unity engine & game design while LLMs handle 100% of the C# scripting. |
+| **Dev-Learning** | 📚 Ongoing | C / Python | Strengthening core algorithmic thinking and system fundamentals. |
+| **Web-Architecture** | 📅 Summer Plan | HTML / CSS / JS / React / Typescript / node.js / Props | Mastering DOM manipulation and layout structures before moving to frameworks. |
+
+## 🛠 TECH STACK & ECOSYSTEM
+
+### ⚡ Core Foundation (Active)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,python,html,css" />
+</p>
+
+- **Algorithmic Thinking:** Building strong fundamentals with C and Python.
+- **Web Layouts:** Mastering structural design with HTML & CSS.
+
+### 🎮 Game Systems & Vibe Coding
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=unity,vscode,github,blender,figma" />
+</p>
+
+- **Role:** Unity Architect & Level Designer.
+- **AI Stack:** Prompting Cursor & Claude for complex C# logic.
+
+### 🎯 Summer 2026 Focus (Internship Prep)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs" />
+</p>
+
+- **Objective:** Deep dive into JavaScript ecosystem.
+- **Roadmap:** JS Fundamentals -> React Component Logic -> TypeScript Safety -> Node.js Backend.
 
 ---
 
@@ -68,15 +110,6 @@ Iterative problem solving
 Hands-on learning with AI support
 ```
 
----
-
-## ⚡ TECHNOLOGIES
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,python,html,css,js,git,github,vscode,unity,figma,blender" />
-</p>
-
----
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F7FF,100:8A2BE2&height=2"/>
 
@@ -87,7 +120,7 @@ Hands-on learning with AI support
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkuhanakar&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
----
+
 
 ## 🔥 STREAK
 
@@ -95,7 +128,6 @@ Hands-on learning with AI support
   <img src="https://streak-stats.demolab.com?user=utkuhanakar&theme=tokyonight&hide_border=true"/>
 </p>
 
----
 
 ## 📡 ACTIVITY
 
@@ -103,7 +135,6 @@ Hands-on learning with AI support
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=utkuhanakar&theme=tokyo-night&hide_border=true"/>
 </p>
 
----
 
 ## ⏱ WAKATIME
 <!--START_SECTION:waka-->
@@ -145,14 +176,13 @@ CLI Tools         → mini-scoreboard (Python Enterprise Arch.)
 
 <h3>🌐 CONNECT WITH ME</h3>
 
-<p align="center"> <a href="https://bio.site/utkuhanakar"> <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white" />  </a> <a href="https://medium.com/@utkuhanakar"> <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" /> </a> <a href="https://dev.to/utkuhanakar"> <img src="https://img.shields.io/badge/Dev.to-000000?style=for-the-badge&logo=dev.to&logoColor=white" /> </a> <a href="https://huggingface.co/Utkuhanakar"> <img src="https://img.shields.io/badge/HuggingFace-FCC624?style=for-the-badge&logo=huggingface&logoColor=black" /> </a> <a href="https://www.kaggle.com/utkuhanakar"> <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /> </a> <a href="https://www.linkedin.com/in/utkuhanakar/"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /> </a> <a href="https://x.com/USERNAME"> <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=twitter&logoColor=white" /> </a> <a href="mailto:email-removed"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /> </a> </p>
+<p align="center"> <a href="https://utkuhanakar.github.io/Portfolio/"> <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white" />  </a> <a href="https://medium.com/@utkuhanakar"> <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" /> </a> <a href="https://dev.to/utkuhanakar"> <img src="https://img.shields.io/badge/Dev.to-000000?style=for-the-badge&logo=dev.to&logoColor=white" /> </a> <a href="https://huggingface.co/Utkuhanakar"> <img src="https://img.shields.io/badge/HuggingFace-FCC624?style=for-the-badge&logo=huggingface&logoColor=black" /> </a> <a href="https://www.kaggle.com/utkuhanakar"> <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /> </a> <a href="https://www.linkedin.com/in/utkuhanakar/"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /> </a> <a href="https://x.com/USERNAME"> <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=twitter&logoColor=white" /> </a> <a href="mailto:email-removed"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /> </a> </p>
+
 ## ⚙️ CORE LOOP
 
 ```text id="corex1"
 Build → Analyze → Improve → Repeat
 ```
-
----
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:8A2BE2&height=120&section=footer"/>
