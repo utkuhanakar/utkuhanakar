@@ -4,7 +4,7 @@
 
 Hi, I'm Utkuhan. I study software engineering at Samsun University and spend most evenings building games and AI tools.
 
-<sub>The aurora above is drawn from my commits: its shape is the past year, week by week, and its brightness is the last seven days (346 commits). Every named star is someone who starred one of my repositories.</sub>
+<sub>The aurora above is drawn from my commits: its shape is the past year, week by week, and its brightness is the last seven days (352 commits). Every named star is someone who starred one of my repositories.</sub>
 
 <img src="assets/garland.svg" width="100%" alt="">
 
