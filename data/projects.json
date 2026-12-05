@@ -1,0 +1,34 @@
+[
+  {
+    "key": "strike-lab",
+    "label": "strike lab",
+    "title": "Strike Lab",
+    "stack": "Python · computer vision",
+    "text": "Reads boxing and MMA footage and logs every punch: who threw it, where it landed and how hard. A course project that grew into the thing I work on most.",
+    "last_push": "2026-12-05"
+  },
+  {
+    "key": "fco",
+    "label": "fco 2026",
+    "title": "Football Club Operations 2026",
+    "stack": "Unity · C#",
+    "text": "A football club management game built around decisions instead of spreadsheets.",
+    "last_push": "2026-11-19"
+  },
+  {
+    "key": "han-tribe",
+    "label": "han tribe",
+    "title": "HAN_TRIBE",
+    "stack": "Unity · C#",
+    "text": "A survival game about keeping a tribe alive. My first big game. It is snowed in at the moment; I will come back to it.",
+    "last_push": "2026-11-05"
+  },
+  {
+    "key": "bring-more-ice",
+    "label": "bring more ice",
+    "title": "Bring More Ice",
+    "stack": "Unity · Blender",
+    "text": "A co-op game for up to four players. The rest stays under wraps for now.",
+    "last_push": null
+  }
+]
