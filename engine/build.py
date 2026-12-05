@@ -71,14 +71,20 @@ def contributions() -> dict[dt.date, int]:
 def stargazers() -> list[str]:
     cache = DATA / "stargazers.json"
     repos = gh(f"users/{USER}/repos?type=owner&per_page=100")
-    if repos is not None:
-        names: list[str] = []
-        for r in repos:
-            if r.get("fork") or not r.get("stargazers_count"):
-                continue
-            for s in gh(f"repos/{USER}/{r['name']}/stargazers?per_page=100") or []:
-                if s["login"] != USER and s["login"] not in names:
-                    names.append(s["login"])
+    ok = repos is not None
+    names: list[str] = []
+    for r in repos or []:
+        if r.get("fork") or not r.get("stargazers_count"):
+            continue
+        gazers = gh(f"repos/{USER}/{r['name']}/stargazers?per_page=100")
+        if gazers is None:              # token cannot read it: keep the last known list
+            ok = False
+            break
+        for s in gazers:
+            if s["login"] != USER and s["login"] not in names:
+                names.append(s["login"])
+    print("stargazers:", "updated" if ok else "kept from cache", len(names) if ok else "")
+    if ok:
         cache.write_text(json.dumps(names, indent=2), encoding="utf-8")
     return json.loads(cache.read_text(encoding="utf-8")) if cache.exists() else []
 
@@ -113,14 +119,20 @@ def projects() -> list[dict]:
 def wakatime() -> list[tuple[str, float]] | None:
     key = os.environ.get("WAKATIME_API_KEY")
     if not key:
+        print("wakatime: no key")
         return None
     req = urllib.request.Request("https://wakatime.com/api/v1/users/current/stats/last_7_days", headers={
         "Authorization": "Basic " + base64.b64encode(key.encode()).decode(), "User-Agent": "profile-build"})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
             stats = json.load(r)["data"]
-    except (urllib.error.URLError, KeyError):
+    except urllib.error.HTTPError as e:
+        print("wakatime: HTTP", e.code)          # status only, never the key
         return None
+    except (urllib.error.URLError, KeyError, ValueError) as e:
+        print("wakatime:", type(e).__name__)
+        return None
+    print("wakatime: ok,", len(stats.get("languages", [])), "languages")
     return [(l["name"], l["total_seconds"] / 3600) for l in stats.get("languages", [])]
 
 
