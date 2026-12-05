@@ -10,13 +10,9 @@ Hi, I'm Utkuhan. I study software engineering at Samsun University and spend mos
 
 <br>
 
-<p align="center"><img src="assets/heading-map.svg" width="20%" alt="The map"></p>
-
-<sub>My projects, drawn as places. Smoke and lit windows mean commits this week. Dim lights mean a couple of weeks. Snow on the roof means I have not touched it for a month.</sub>
-
-<img src="assets/map.svg" width="100%" alt="Map of my projects as places in the snow">
-
-{{cards}}
+<!-- projects -->
+{{projects}}
+<!-- /projects -->
 
 <br>
 
@@ -67,8 +63,7 @@ Leave something before you go. Each button opens a ready-made issue. Submit it, 
 <a href="https://www.linkedin.com/in/utkuhanakar/">LinkedIn</a> &nbsp;·&nbsp;
 <a href="https://huggingface.co/Utkuhanakar">Hugging Face</a> &nbsp;·&nbsp;
 <a href="https://www.kaggle.com/utkuhanakar">Kaggle</a> &nbsp;·&nbsp;
-<a href="https://medium.com/@utkuhanakar">Medium</a> &nbsp;·&nbsp;
-<a href="mailto:email-removed">email-removed</a>
+<a href="https://medium.com/@utkuhanakar">Medium</a>
 </p>
 
 <p align="center"><sub>Every image here is drawn by a small Python engine in this repository and redrawn each night. The snow stops on 1 March.</sub></p>

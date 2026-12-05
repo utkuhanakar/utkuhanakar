@@ -202,7 +202,9 @@ def main() -> None:
                      f'<b>{p["title"]}</b> &middot; {p["stack"]}<br>\n<sub>{p["text"]}</sub>')
     rows = "".join(f"<tr>\n<td width=\"50%\" valign=\"top\">\n{cells[i]}\n</td>\n<td width=\"50%\" valign=\"top\">\n"
                    f"{cells[i + 1] if i + 1 < len(cells) else ''}\n</td>\n</tr>\n" for i in range(0, len(cells), 2))
+    plist = "\n".join(f"- **{p['title']}** &middot; {p['stack']}<br><sub>{p['text']}</sub>" for p in items)
     readme = (tpl.replace("{{cards}}", f"<table>\n{rows}</table>")
+                 .replace("{{projects}}", "**Projects**\n\n" + plist)
                  .replace("{{snowman_link}}", issue_link("snowman", "build your snowman"))
                  .replace("{{snowball_link}}", issue_link("snowball", "count your snowball"))
                  .replace("{{light_link}}", issue_link("light", "hang your light"))

@@ -4,44 +4,20 @@
 
 Hi, I'm Utkuhan. I study software engineering at Samsun University and spend most evenings building games and AI tools.
 
-<sub>The aurora above is drawn from my commits: its shape is the past year, week by week, and its brightness is the last seven days (352 commits). Every named star is someone who starred one of my repositories.</sub>
+<sub>The aurora above is drawn from my commits: its shape is the past year, week by week, and its brightness is the last seven days (347 commits). Every named star is someone who starred one of my repositories.</sub>
 
 <img src="assets/garland.svg" width="100%" alt="">
 
 <br>
 
-<p align="center"><img src="assets/heading-map.svg" width="20%" alt="The map"></p>
+<!-- projects -->
+**Projects**
 
-<sub>My projects, drawn as places. Smoke and lit windows mean commits this week. Dim lights mean a couple of weeks. Snow on the roof means I have not touched it for a month.</sub>
-
-<img src="assets/map.svg" width="100%" alt="Map of my projects as places in the snow">
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/card-strike-lab.svg" width="100%" alt="Strike Lab"><br>
-<b>Strike Lab</b> &middot; Python · computer vision<br>
-<sub>Reads boxing and MMA footage and logs every punch: who threw it, where it landed and how hard. A course project that grew into the thing I work on most.</sub>
-</td>
-<td width="50%" valign="top">
-<img src="assets/card-fco.svg" width="100%" alt="Football Club Operations 2026"><br>
-<b>Football Club Operations 2026</b> &middot; Unity · C#<br>
-<sub>A football club management game built around decisions instead of spreadsheets.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/card-han-tribe.svg" width="100%" alt="HAN_TRIBE"><br>
-<b>HAN_TRIBE</b> &middot; Unity · C#<br>
-<sub>A survival game about keeping a tribe alive. My first big game. It is snowed in at the moment; I will come back to it.</sub>
-</td>
-<td width="50%" valign="top">
-<img src="assets/card-bring-more-ice.svg" width="100%" alt="Bring More Ice"><br>
-<b>Bring More Ice</b> &middot; Unity · Blender<br>
-<sub>A co-op game for up to four players. The rest stays under wraps for now.</sub>
-</td>
-</tr>
-</table>
+- **Strike Lab** &middot; Python · computer vision<br><sub>Reads boxing and MMA footage and logs every punch: who threw it, where it landed and how hard. A course project that grew into the thing I work on most.</sub>
+- **Football Club Operations 2026** &middot; Unity · C#<br><sub>A football club management game built around decisions instead of spreadsheets.</sub>
+- **HAN_TRIBE** &middot; Unity · C#<br><sub>A survival game about keeping a tribe alive. My first big game. It is snowed in at the moment; I will come back to it.</sub>
+- **Bring More Ice** &middot; Unity · Blender<br><sub>A co-op game for up to four players. The rest stays under wraps for now.</sub>
+<!-- /projects -->
 
 <br>
 
@@ -90,8 +66,7 @@ Leave something before you go. Each button opens a ready-made issue. Submit it, 
 <a href="https://www.linkedin.com/in/utkuhanakar/">LinkedIn</a> &nbsp;·&nbsp;
 <a href="https://huggingface.co/Utkuhanakar">Hugging Face</a> &nbsp;·&nbsp;
 <a href="https://www.kaggle.com/utkuhanakar">Kaggle</a> &nbsp;·&nbsp;
-<a href="https://medium.com/@utkuhanakar">Medium</a> &nbsp;·&nbsp;
-<a href="mailto:email-removed">email-removed</a>
+<a href="https://medium.com/@utkuhanakar">Medium</a>
 </p>
 
 <p align="center"><sub>Every image here is drawn by a small Python engine in this repository and redrawn each night. The snow stops on 1 March.</sub></p>
