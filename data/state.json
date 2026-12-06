@@ -2,7 +2,9 @@
   "snowmen": [
     "utkuhanakar"
   ],
-  "lights": [],
+  "lights": [
+    "utkuhanakar"
+  ],
   "snowballs": {},
   "snowball_last": {}
 }
