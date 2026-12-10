@@ -5,6 +5,10 @@
   "lights": [
     "utkuhanakar"
   ],
-  "snowballs": {},
-  "snowball_last": {}
+  "snowballs": {
+    "utkuhanakar": 1
+  },
+  "snowball_last": {
+    "utkuhanakar": "2026-12-10"
+  }
 }
