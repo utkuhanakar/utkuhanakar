@@ -5,7 +5,7 @@
     "title": "Strike Lab",
     "stack": "Python · computer vision",
     "text": "Reads boxing and MMA footage and logs every punch: who threw it, where it landed and how hard. A course project that grew into the thing I work on most.",
-    "last_push": "2026-12-10"
+    "last_push": "2026-12-11"
   },
   {
     "key": "fco",
@@ -13,7 +13,7 @@
     "title": "Football Club Operations 2026",
     "stack": "Unity · C#",
     "text": "A football club management game built around decisions instead of spreadsheets.",
-    "last_push": "2026-11-19"
+    "last_push": "2026-12-11"
   },
   {
     "key": "han-tribe",
