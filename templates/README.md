@@ -2,9 +2,19 @@
 
 <img src="assets/aurora.svg" width="100%" alt="A figure with a lantern on a frozen lake under the northern lights">
 
-Hi, I'm Utkuhan. I study software engineering at Samsun University and spend most evenings building games and AI tools.
+Hi, I'm Utkuhan. I study software engineering at Samsun University and build games, computer vision tools and small AI utilities.
 
 <sub>The aurora above is drawn from my commits: its shape is the past year, week by week, and its brightness is the last seven days ({{week}} commits). Every named star is someone who starred one of my repositories.</sub>
+
+**Now:** finishing Strike Lab (punch detection for boxing and MMA video) · shipping skill-diet 0.2
+
+[LinkedIn](https://www.linkedin.com/in/utkuhanakar/) · [Hugging Face](https://huggingface.co/Utkuhanakar) · [Kaggle](https://www.kaggle.com/utkuhanakar) · [Medium](https://medium.com/@utkuhanakar)
+
+**Open projects**
+
+- **[skill-diet](https://github.com/utkuhanakar/skill-diet)** &middot; Node.js<br><sub>Ranks your Claude Code plugins by what they add to each session, and turns off the ones you don't use.</sub>
+- **[React Academy](https://github.com/utkuhanakar/React-Academy-University-Final-Project)** &middot; React 19 · TypeScript · Vite<br><sub>Interactive React course with lessons, quizzes and a live code sandbox. [Live demo](https://utkuhanakar.github.io/React-Academy-University-Final-Project/)</sub>
+- **[Patient Analysis System](https://github.com/utkuhanakar/Patient-Analysis-System-C)** &middot; C<br><sub>Console app for patient tracking with dynamic memory and file I/O.</sub>
 
 <img src="assets/garland.svg" width="100%" alt="">
 
@@ -58,12 +68,5 @@ Leave something before you go. Each button opens a ready-made issue. Submit it, 
 <!-- /fire -->
 
 <img src="assets/garland.svg" width="100%" alt="">
-
-<p align="center">
-<a href="https://www.linkedin.com/in/utkuhanakar/">LinkedIn</a> &nbsp;·&nbsp;
-<a href="https://huggingface.co/Utkuhanakar">Hugging Face</a> &nbsp;·&nbsp;
-<a href="https://www.kaggle.com/utkuhanakar">Kaggle</a> &nbsp;·&nbsp;
-<a href="https://medium.com/@utkuhanakar">Medium</a>
-</p>
 
 <p align="center"><sub>Every image here is drawn by a small Python engine in this repository and redrawn each night. The snow stops on 1 March.</sub></p>

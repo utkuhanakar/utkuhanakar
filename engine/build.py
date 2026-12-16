@@ -204,7 +204,7 @@ def main() -> None:
                    f"{cells[i + 1] if i + 1 < len(cells) else ''}\n</td>\n</tr>\n" for i in range(0, len(cells), 2))
     plist = "\n".join(f"- **{p['title']}** &middot; {p['stack']}<br><sub>{p['text']}</sub>" for p in items)
     readme = (tpl.replace("{{cards}}", f"<table>\n{rows}</table>")
-                 .replace("{{projects}}", "**Projects**\n\n" + plist)
+                 .replace("{{projects}}", "**In progress** &middot; <sub>private for now</sub>\n\n" + plist)
                  .replace("{{snowman_link}}", issue_link("snowman", "build your snowman"))
                  .replace("{{snowball_link}}", issue_link("snowball", "count your snowball"))
                  .replace("{{light_link}}", issue_link("light", "hang your light"))
