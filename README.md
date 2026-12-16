@@ -4,7 +4,7 @@
 
 Hi, I'm Utkuhan. I study software engineering at Samsun University and build games, computer vision tools and small AI utilities.
 
-<sub>The aurora above is drawn from my commits: its shape is the past year, week by week, and its brightness is the last seven days (162 commits). Every named star is someone who starred one of my repositories.</sub>
+<sub>The aurora above is drawn from my commits: its shape is the past year, week by week, and its brightness is the last seven days (165 commits). Every named star is someone who starred one of my repositories.</sub>
 
 **Now:** finishing Strike Lab (punch detection for boxing and MMA video) · shipping skill-diet 0.2
 
