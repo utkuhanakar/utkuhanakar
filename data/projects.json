@@ -14,21 +14,5 @@
     "stack": "Unity · C#",
     "text": "A football club management game built around decisions instead of spreadsheets.",
     "last_push": "2026-12-11"
-  },
-  {
-    "key": "han-tribe",
-    "label": "han tribe",
-    "title": "HAN_TRIBE",
-    "stack": "Unity · C#",
-    "text": "A survival game about keeping a tribe alive. My first big game. It is snowed in at the moment; I will come back to it.",
-    "last_push": "2026-11-05"
-  },
-  {
-    "key": "bring-more-ice",
-    "label": "bring more ice",
-    "title": "Bring More Ice",
-    "stack": "Unity · Blender",
-    "text": "A co-op game for up to four players. The rest stays under wraps for now.",
-    "last_push": null
   }
 ]

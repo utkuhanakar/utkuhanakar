@@ -13,8 +13,6 @@ Hi, I'm Utkuhan. I study software engineering at Samsun University and build gam
 **Open projects**
 
 - **[skill-diet](https://github.com/utkuhanakar/skill-diet)** &middot; Node.js<br><sub>Ranks your Claude Code plugins by what they add to each session, and turns off the ones you don't use.</sub>
-- **[React Academy](https://github.com/utkuhanakar/React-Academy-University-Final-Project)** &middot; React 19 · TypeScript · Vite<br><sub>Interactive React course with lessons, quizzes and a live code sandbox. [Live demo](https://utkuhanakar.github.io/React-Academy-University-Final-Project/)</sub>
-- **[Patient Analysis System](https://github.com/utkuhanakar/Patient-Analysis-System-C)** &middot; C<br><sub>Console app for patient tracking with dynamic memory and file I/O.</sub>
 
 <img src="assets/garland.svg" width="100%" alt="">
 

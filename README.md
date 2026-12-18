@@ -13,8 +13,6 @@ Hi, I'm Utkuhan. I study software engineering at Samsun University and build gam
 **Open projects**
 
 - **[skill-diet](https://github.com/utkuhanakar/skill-diet)** &middot; Node.js<br><sub>Ranks your Claude Code plugins by what they add to each session, and turns off the ones you don't use.</sub>
-- **[React Academy](https://github.com/utkuhanakar/React-Academy-University-Final-Project)** &middot; React 19 · TypeScript · Vite<br><sub>Interactive React course with lessons, quizzes and a live code sandbox. [Live demo](https://utkuhanakar.github.io/React-Academy-University-Final-Project/)</sub>
-- **[Patient Analysis System](https://github.com/utkuhanakar/Patient-Analysis-System-C)** &middot; C<br><sub>Console app for patient tracking with dynamic memory and file I/O.</sub>
 
 <img src="assets/garland.svg" width="100%" alt="">
 
@@ -25,8 +23,6 @@ Hi, I'm Utkuhan. I study software engineering at Samsun University and build gam
 
 - **Strike Lab** &middot; Python · computer vision<br><sub>Reads boxing and MMA footage and logs every punch: who threw it, where it landed and how hard. A course project that grew into the thing I work on most.</sub>
 - **Football Club Operations 2026** &middot; Unity · C#<br><sub>A football club management game built around decisions instead of spreadsheets.</sub>
-- **HAN_TRIBE** &middot; Unity · C#<br><sub>A survival game about keeping a tribe alive. My first big game. It is snowed in at the moment; I will come back to it.</sub>
-- **Bring More Ice** &middot; Unity · Blender<br><sub>A co-op game for up to four players. The rest stays under wraps for now.</sub>
 <!-- /projects -->
 
 <br>
