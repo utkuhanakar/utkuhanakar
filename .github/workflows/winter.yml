@@ -1,11 +1,9 @@
 name: Winter
 
+# Paused on 18 Dec 2026: the profile is now a plain README.
+# To bring the winter scene back, restore the schedule and issues triggers from git history.
 on:
-  schedule:
-    - cron: "5 21 * * *"        # 00:05 in Türkiye: new day, new advent door, fresh snow
   workflow_dispatch:
-  issues:
-    types: [opened]
 
 permissions:
   contents: write
