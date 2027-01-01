@@ -42,14 +42,6 @@ Leave something before you go. Each button opens a ready-made issue. Submit it, 
 <img src="assets/snowballs.svg" width="100%" alt="Snowball leaderboard">
 
 
-<br>
-
-<p align="center"><img src="assets/heading-advent.svg" width="22%" alt="Advent"></p>
-
-<sub>One door opens every day in December. What is inside depends on how much I built that day: a snowflake for a quiet day, then a candle, a gift, and a star.</sub>
-
-<a href="https://github.com/utkuhanakar?tab=overview&from=2026-12-01&to=2026-12-31"><img src="assets/advent.svg" width="100%" alt="December advent calendar"></a>
-
 
 <br>
 
